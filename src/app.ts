@@ -30,7 +30,7 @@ function home(root: HTMLElement): void {
       h('h1', {}, 'See how ciphers work, then break them.'),
       field({ label: 'Type a message', value: start, role: 'plain', maxLength: 60, onInput: update }).el,
       result,
-      h('p', { class: 'colour-key' }, 'In every lab, ', h('b', { class: 'is-plain' }, 'red is readable'), ', ', h('b', { class: 'is-key' }, 'blue is key'), ' and ', h('b', { class: 'is-cipher' }, 'black is encrypted'), '. Security engineers really do call the two sides red and black.'),
+      h('p', { class: 'colour-key' }, 'In every lab, ', h('b', { class: 'is-plain' }, 'red is readable'), ', ', h('b', { class: 'is-key' }, 'blue is key'), ' and ', h('b', { class: 'is-cipher' }, 'a solid block is encrypted'), '. Security engineers really do call the two sides red and black.'),
     ),
     h(
       'div',

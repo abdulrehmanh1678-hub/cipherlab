@@ -42,7 +42,7 @@ Every lab keeps its settings in the address, so a link such as `#/aes?step=4&byt
   <img src="docs/rsa-dark.png" alt="RSA key generation in the dark theme" width="49%" />
 </p>
 
-The colours follow a real convention. Security engineers separate *red* signals, which carry readable text, from *black* ones, which are encrypted. Here red is always readable, black is always encrypted, and blue is key.
+The colours follow a real convention. Security engineers separate *red* signals, which carry readable text, from *black* ones, which are encrypted. Here red is always readable, blue is key, and solid blocks (black, or white in the dark theme) are encrypted.
 
 ## How it is checked
 
