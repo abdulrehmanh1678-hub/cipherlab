@@ -35,6 +35,7 @@ jobs:
   browser:
     name: Open every lab in Chrome
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -47,8 +48,7 @@ jobs:
         run: npm run screenshots
         env:
           CHROME_PATH: /usr/bin/google-chrome
-          ALL: '1'
-          SHOTS: ${{ runner.temp }}/shots
+          CHECK: '1'
 
   deploy:
     name: Deploy to GitHub Pages
