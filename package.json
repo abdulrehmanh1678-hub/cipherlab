@@ -1,0 +1,49 @@
+{
+  "name": "cipherlab",
+  "version": "1.0.0",
+  "description": "An interactive cryptography lab: step through classical ciphers, AES, RSA, Diffie-Hellman and SHA-256, then break the weak ones.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "screenshots": "node scripts/screenshots.mjs",
+    "language-model": "node scripts/build-language-model.mjs"
+  },
+  "keywords": [
+    "cryptography",
+    "aes",
+    "rsa",
+    "sha-256",
+    "diffie-hellman",
+    "cryptanalysis",
+    "vigenere",
+    "education",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "jsdom": "^31.3.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/martian-mono": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1"
+  }
+}
