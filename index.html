@@ -5,11 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>CipherLab: see how ciphers work, then break them</title>
     <meta name="description" content="An interactive cryptography lab. Step through Caesar, Vigenère, AES, RSA, Diffie-Hellman and SHA-256, break the weak ones, and practise with worked answers." />
+    <!-- Publishing your own copy? Change these addresses to yours. -->
+    <link rel="canonical" href="https://abdulrehmanh1678-hub.github.io/cipherlab/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://abdulrehmanh1678-hub.github.io/cipherlab/" />
+    <meta property="og:title" content="CipherLab: see how ciphers work, then break them" />
+    <meta property="og:description" content="Step through eleven topics from Caesar to AES, RSA and SHA-256, and break the ones that can be broken." />
+    <meta property="og:image" content="https://abdulrehmanh1678-hub.github.io/cipherlab/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A message, its key and the encrypted letters in three rows" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <div id="app"><noscript>CipherLab needs JavaScript. Everything runs in your browser and nothing is sent anywhere.</noscript></div>
+    <div id="app">
+      <!-- Until the labs load, and for search engines that don't run scripts. -->
+      <h1>See how ciphers work, then break them.</h1>
+      <p>Eleven labs, from the Caesar cipher to AES, RSA, Diffie-Hellman and SHA-256. Follow every value through each step, break the weak ciphers, and practise with worked answers.</p>
+      <noscript>CipherLab needs JavaScript. Everything runs in your browser and nothing is sent anywhere.</noscript>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
